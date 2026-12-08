@@ -14,7 +14,7 @@ Hi there 👋
 🛠 Backend Stack
 <br>
 
-[![My Skills](https://skillicons.dev/icons?i=go,mysql,postgresql,redis,kafka,docker,git&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=go,mysql,postgresql,redis,kafka,docker,git,k8s&theme=light)](https://skillicons.dev)
 </div>
 
 Bio: I'm learning English and Japanese as a hobby.
